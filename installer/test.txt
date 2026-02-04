@@ -1,0 +1,1 @@
+setx cakebaker "C:/Program Files (x86)/Cake Baker"
