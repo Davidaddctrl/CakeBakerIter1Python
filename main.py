@@ -849,9 +849,9 @@ def search_saves():
 
 search_saves()
 
-back_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text(" Back to\nmain menu", fontsmall),
+back_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text("Back to main menu", fontsmall),
                                                               (8, 160, 69), 0, 0,
-                                                              render_text(" Back to\nmain menu",
+                                                              render_text("Back to main menu",
                                                                           fontsmall).get_width() + 40, 100,
                                                               10, border_radius=15, draw_groups=(load_group, save_group))
 back_btn.bottomright = 1270, 710
@@ -990,21 +990,21 @@ create_new_save_btn.bottomright = (1270, 710)
 create_new_save_btn.right = back_btn.left - 10
 create_new_save_btn.centery = back_btn.centery
 
-next_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text("Next\nPage", fontmediumsmall),
+next_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text("Next Page", fontmediumsmall),
                                                               (8, 160, 69), 0, 0,
-                                                              render_text("Next\nPage",
+                                                              render_text("Next Page",
                                                                           fontmediumsmall).get_width() + 35,
-                                                              render_text("Next\nPage",
+                                                              render_text("Next Page",
                                                                           fontmediumsmall).get_height() + 35,
                                                               10, border_radius=15)
 next_btn.centery = close_btn_alternate_rect.centery
 next_btn.right = close_btn_alternate_rect.left - 10
 
-previous_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text("Previous\n  Page", fontmediumsmall),
+previous_btn = eg.LabeledBorderedRectangle.init_text_from_surface(window, render_text("Previous Page", fontmediumsmall),
                                                               (8, 160, 69), 0, 0,
-                                                              render_text("Previous\n  Page",
+                                                              render_text("Previous Page",
                                                                           fontmediumsmall).get_width() + 35,
-                                                              render_text("Previous\n  Page",
+                                                              render_text("Previous Page",
                                                                           fontmediumsmall).get_height() + 35,
                                                               10, border_radius=15)
 previous_btn.centery = close_btn_alternate_rect.centery
@@ -1140,7 +1140,7 @@ def raw_load(json):
             item.more_level = result.get("more_level", 0)
     except KeyError:
         stopwatch.start()
-        error_text = "Your save seems to be corrupted\nIs it from a previous version\nYour save has been loaded to " \
+        error_text = "Your save seems to be corrupted Is it from a previous version Your save has been loaded to " \
                      "the fullest extent possible"
         pending_state = ERROR
     except JSONDecodeError:
